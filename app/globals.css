@@ -1,9 +1,2 @@
 @import "tailwindcss";
 
-body {
-   background-color: #000;
-   text-align: center;
-   color: #fff;
-   padding: 20px;
-   
-}
